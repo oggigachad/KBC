@@ -2,17 +2,15 @@
 
 <div align="center">
 
-![KBC AI Banner](https://img.shields.io/badge/KBC-AI%20Quiz%20Platform-gold?style=for-the-badge&logo=brain&logoColor=white)
-
-[![Next.js](https://img.shields.io/badge/Next.js-15-black?style=flat-square&logo=next.js)](https://nextjs.org/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue?style=flat-square&logo=typescript)](https://www.typescriptlang.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.4-38B2AC?style=flat-square&logo=tailwind-css)](https://tailwindcss.com/)
-[![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat-square&logo=python)](https://www.python.org/)
-[![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
+![Next.js](https://img.shields.io/badge/Next.js-15-black?style=flat-square&logo=next.js)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue?style=flat-square&logo=typescript)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.4-38B2AC?style=flat-square&logo=tailwind-css)
+![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat-square&logo=python)
+![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 
 **An intelligent quiz platform inspired by "Kaun Banega Crorepati" with ML-powered adaptive difficulty, ELO rating system, and real-time analytics.**
 
-[Live Demo](#) · [Features](#-features) · [Tech Stack](#-tech-stack) · [Installation](#-installation) · [Author](#-author)
+[Features](#-features) · [Tech Stack](#-tech-stack) · [Installation](#-installation) · [Author](#-author)
 
 </div>
 
@@ -196,22 +194,6 @@ Export your gameplay data for ML model training:
 
 ---
 
-## 🖼️ Screenshots
-
-<div align="center">
-
-| Home Screen | Quiz Screen |
-|:-----------:|:-----------:|
-| ![Home](https://via.placeholder.com/400x300/1e3a8a/fbbf24?text=Home+Screen) | ![Quiz](https://via.placeholder.com/400x300/1e3a8a/fbbf24?text=Quiz+Screen) |
-
-| Analytics Dashboard | Player Profile |
-|:-------------------:|:--------------:|
-| ![Analytics](https://via.placeholder.com/400x300/1e3a8a/fbbf24?text=Analytics) | ![Profile](https://via.placeholder.com/400x300/1e3a8a/fbbf24?text=Profile) |
-
-</div>
-
----
-
 ## 🤝 Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
@@ -232,16 +214,12 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👨‍💻 Author
 
-<div align="center">
+**Aakash Sarang**
 
-### **Aakash Sarang**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aakash%20Sarang-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/aakash-sarang-38b681263/)
+[![GitHub](https://img.shields.io/badge/GitHub-oggigachad-181717?style=flat-square&logo=github)](https://github.com/oggigachad)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aakash%20Sarang-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aakash-sarang-38b681263/)
-[![GitHub](https://img.shields.io/badge/GitHub-oggigachad-181717?style=for-the-badge&logo=github)](https://github.com/oggigachad)
-
-*AI/Full-Stack Developer | Building intelligent applications*
-
-</div>
+AI/Full-Stack Developer | Building intelligent applications
 
 ---
 
