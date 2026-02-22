@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "question": "Who is the current Prime Minister of India?",
+    "options": ["Narendra Modi", "Rahul Gandhi", "Amit Shah", "Manmohan Singh"],
+    "answer": "Narendra Modi",
+    "hint": "He's serving since 2014."
+  },
+  {
+    "id": 2,
+    "question": "What is the capital of France?",
+    "options": ["London", "Paris", "Berlin", "Madrid"],
+    "answer": "Paris",
+    "hint": "City of lights and love."
+  },
+  {
+    "id": 3,
+    "question": "Which planet is known as the Red Planet?",
+    "options": ["Venus", "Mars", "Jupiter", "Saturn"],
+    "answer": "Mars",
+    "hint": "Named after the Roman god of war."
+  },
+  {
+    "id": 4,
+    "question": "Who wrote 'Romeo and Juliet'?",
+    "options": ["Jane Austen", "William Shakespeare", "Charles Dickens", "Mark Twain"],
+    "answer": "William Shakespeare",
+    "hint": "English playwright from the 16th century."
+  },
+  {
+    "id": 5,
+    "question": "What is the largest ocean on Earth?",
+    "options": ["Atlantic Ocean", "Indian Ocean", "Pacific Ocean", "Arctic Ocean"],
+    "answer": "Pacific Ocean",
+    "hint": "It covers more than 46% of Earth's water surface."
+  },
+  {
+    "id": 6,
+    "question": "In which year did the Titanic sink?",
+    "options": ["1912", "1920", "1905", "1915"],
+    "answer": "1912",
+    "hint": "Early 20th century disaster."
+  },
+  {
+    "id": 7,
+    "question": "What is the smallest country in the world?",
+    "options": ["Monaco", "Vatican City", "Liechtenstein", "San Marino"],
+    "answer": "Vatican City",
+    "hint": "It's an independent city-state in Europe."
+  },
+  {
+    "id": 8,
+    "question": "Who painted the Mona Lisa?",
+    "options": ["Michelangelo", "Leonardo da Vinci", "Raphael", "Donatello"],
+    "answer": "Leonardo da Vinci",
+    "hint": "Italian Renaissance master."
+  },
+  {
+    "id": 9,
+    "question": "What is the chemical symbol for Gold?",
+    "options": ["Go", "Gd", "Au", "Ag"],
+    "answer": "Au",
+    "hint": "From the Latin word 'aurum'."
+  },
+  {
+    "id": 10,
+    "question": "Which country is home to the Great Wall?",
+    "options": ["Japan", "China", "Korea", "Vietnam"],
+    "answer": "China",
+    "hint": "One of the Seven Wonders of the World."
+  },
+  {
+    "id": 11,
+    "question": "What is the fastest land animal?",
+    "options": ["Lion", "Gazelle", "Cheetah", "Greyhound"],
+    "answer": "Cheetah",
+    "hint": "Can reach speeds over 100 km/h."
+  },
+  {
+    "id": 12,
+    "question": "How many strings does a violin have?",
+    "options": ["4", "5", "6", "8"],
+    "answer": "4",
+    "hint": "A standard orchestral instrument."
+  },
+  {
+    "id": 13,
+    "question": "What is the tallest mountain in the world?",
+    "options": ["K2", "Mount Everest", "Kangchenjunga", "Lhotse"],
+    "answer": "Mount Everest",
+    "hint": "Located in the Himalayas."
+  },
+  {
+    "id": 14,
+    "question": "Who invented the telephone?",
+    "options": ["Thomas Edison", "Alexander Graham Bell", "Nikola Tesla", "Benjamin Franklin"],
+    "answer": "Alexander Graham Bell",
+    "hint": "Scottish-born inventor."
+  },
+  {
+    "id": 15,
+    "question": "What is the currency of Japan?",
+    "options": ["Won", "Yuan", "Yen", "Rupee"],
+    "answer": "Yen",
+    "hint": "Represented by the symbol ¥."
+  }
+]
